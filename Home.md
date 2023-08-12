@@ -1,3 +1,11 @@
+```
+    __            __     __
+   / /_   _____  / /_   / /
+  / __ \ / ___/ / __/  / / 
+ / / / // /__  / /_   / /  
+/_/ /_/ \___/  \__/  /_/   
+```
+
 # About
 I collect hostlists from many sources for my dns.
 However, manipulating on > 10 lists when it comes to copy-paste is no fun. (In my case ~60)

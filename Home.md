@@ -14,6 +14,11 @@ So decided to use go. However go doesn't have inbuilt streams. After some tries 
 Rust has comparable interface to streams called iterator. Its extensible.
 So I rewrote current work in rust. yay!
 
-# [Usage](https://github.com/michalszmidt/hctl/wiki/Usage)
-
 # [Installation](https://github.com/michalszmidt/hctl/wiki/Installation)
+
+# [Usage](https://github.com/michalszmidt/hctl/wiki/Usage)
+### [- Options](https://github.com/michalszmidt/hctl/wiki/Usage#options)
+### [- Examples](https://github.com/michalszmidt/hctl/wiki/Usage#examples)
+
+# [Manual](https://github.com/michalszmidt/hctl/wiki/Manual)
+### [- Supported Formats](https://github.com/michalszmidt/hctl/wiki/Manual#supported-formats)

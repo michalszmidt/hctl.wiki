@@ -21,19 +21,20 @@ Options:
 
 ```bash
 
-# hctl -D --help
+# hctl -D -h
 Manipulate on domains
 
 Usage: hctl {domain|--domain|-D} [OPTIONS]
 
 Options:
   -p, --path <path>          Path to file to be read [path without quotes]
-  -o, --out <out>            Path to the out file [path without quotes]
+  -o, --out <out>            Path to the out file [stdout/path without quotes]
   -z, --optimize <optimize>  Optimize for memory or speed, default: memory [memory/speed]
   -c, --config <config>      Path to config [without qoutes]
   -m, --mode <mode>          Process single or multiple lists [single/folder/config]
-  -i, --intro <intro>        Whether append intro "Assembled From:..." to out file from config [yes/no]
-  -r, --rejected <rejected>  Whether save rejected to ./rejected.txt [yes/no]
+  -i, --intro <intro>        Whether append intro "Assembled From:..." to out file from config [true/false]
+  -r, --rejected <rejected>  Whether save rejected to ./rejected.txt [true/false]
+  -f, --format <format>      Type of out format [dnsmasq/loopback/empty/linewise/bind/snort/unbound/machosts/hostperm1/junkbuster/littlesnitch/pdnsd]
   -h, --help                 Print help
 ```
 

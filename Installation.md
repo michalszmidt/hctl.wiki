@@ -56,19 +56,26 @@ I'd like to package this app for at least:
 - WSU - Won't set up for some reason
 
 ## Build notes
+### Current
 | OS  | Comment |
 |-----|---------|
-| Linux glibc | Build on CirrusCI with **Fedora Rawhide**, **rust from repo** |
-| Linux musl | Build on CirrusCI with **Alpine Latest**, **rust from repo** |
-| FreeBSD | Build on CirrusCI wit FreeBSD RELEASE, repo modified to fetch not quarterly but **latest**, **rust from repo** |
-| DragonflyBSD | Build on GH **Rust from repo** |
-| NetBSD | Build on GH **Rust from repo** |
+| Linux glibc amd64/aarch64| Build on CirrusCI with **Fedora Rawhide**, **rust from fedora repo** |
+| Linux musl amd64/aarch64 | Build on CirrusCI with **Alpine Latest**, **rust from alpine repo** |
+| FreeBSD amd64 | Build on CirrusCI wit FreeBSD RELEASE, repo modified to fetch not quarterly but **latest**, **rust from repo** |
+| DragonflyBSD | Build on GH **Rust from dfly repo** |
+| NetBSD amd64| Build on GH **Rust from NetBSD repo** |
 | MacOS X amd64 | Build on GH, **rust latest-stable from GH checkout** |
 | MacOS X silicon | Build on CirrusCI, **Rust from homebrew** |
-| Windows | Build on GH, **Rust from GH checkout** |
-| ~OpenBSD~ | Needs Fix |
-| ~Illumos~ | No workflow |
+| Windows amd64 | Build on GH, **Rust from GH checkout** |
 
+### TODO
+| OS  | Comment |
+|-----|---------|
+| ~FreeBSD aarch64~ | No workflow, Rust tier 3 support, no cross-compilation possible, Cirrus custom VM? |
+| ~NetBSD aarch64~ | No workflow, Rust tier 3 support, no cross-compilation possible, Cirrus custom VM? |
+| ~OpenBSD~ | Close, Needs upstream (gh action) Fix, see [this issue](https://github.com/vmactions/openbsd-vm/issues/12) |
+| ~Illumos~ | No workflow, Cirrus custom VM? |
+| ~Windows aarch64~ | Non-goal? Is there anyone actually using it? |
 
 ## GitHub Download Stats
 

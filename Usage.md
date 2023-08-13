@@ -43,7 +43,6 @@ Options:
 - `intro` appends below text in the beginning:
 ```text
 # This hostlist was assembled
-# Using https://github.com/michalszmidt/hctl by Michał Szmidt
 # From other lists:
 #     - https://...
 #     - https://...

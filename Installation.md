@@ -71,14 +71,14 @@ I'd like to package this app for at least:
 ### TODO
 | OS  | Comment |
 |-----|---------|
-| ~FreeBSD aarch64~ | No workflow, Rust tier 3 support, no cross-compilation possible, Cirrus custom VM? |
-| ~NetBSD aarch64~ | No workflow, Rust tier 3 support, no cross-compilation possible, Cirrus custom VM? |
-| ~OpenBSD~ | Close, Needs upstream (gh action) Fix, see [this issue](https://github.com/vmactions/openbsd-vm/issues/12) |
-| ~Windows aarch64~ | Non-goal? |
-| ~Illumos~ | No workflow, Cirrus custom VM? |
-| ~Redox~ | No workflow, Cirrus custom VM? |
-| ~Haiku~ | No workflow, Cirrus custom VM? |
-| ~Fuschia/Dhalia~ | No workflow, Cirrus custom VM? |
+| ~OpenBSD amd64~ | Needs gh action runner fix, see [this issue](https://github.com/vmactions/openbsd-vm/issues/12) |
+| ~Windows aarch64~ | Rust Tier 2 support, cross-compilation possible, but Ring doesn't build, see [this issue](https://github.com/briansmith/ring/issues/1167) |
+| ~FreeBSD aarch64~ | Rust tier 3 support, no cross-compilation possible, no aarch64 runner |
+| ~NetBSD aarch64~ |   Rust tier 3 support, no cross-compilation possible, no aarch64 runner  |
+| ~Illumos~ | No research, no ready runners |
+| ~Redox~ | No research, no ready runners  |
+| ~Haiku~ | No research, no ready runners  |
+| ~Fuschia/Dhalia~ | No research, no ready runners  |
 
 
 ## GitHub Download Stats

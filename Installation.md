@@ -74,8 +74,12 @@ I'd like to package this app for at least:
 | ~FreeBSD aarch64~ | No workflow, Rust tier 3 support, no cross-compilation possible, Cirrus custom VM? |
 | ~NetBSD aarch64~ | No workflow, Rust tier 3 support, no cross-compilation possible, Cirrus custom VM? |
 | ~OpenBSD~ | Close, Needs upstream (gh action) Fix, see [this issue](https://github.com/vmactions/openbsd-vm/issues/12) |
+| ~Windows aarch64~ | Non-goal? |
 | ~Illumos~ | No workflow, Cirrus custom VM? |
-| ~Windows aarch64~ | Non-goal? Is there anyone actually using it? |
+| ~Redox~ | No workflow, Cirrus custom VM? |
+| ~Haiku~ | No workflow, Cirrus custom VM? |
+| ~Fuschia/Dhalia~ | No workflow, Cirrus custom VM? |
+
 
 ## GitHub Download Stats
 

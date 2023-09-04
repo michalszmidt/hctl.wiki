@@ -73,8 +73,9 @@ Note that you can get rid of openssl dependency if you want, by building from so
 ### Current
 | OS  | Comment |
 |-----|---------|
-| Linux glibc amd64/aarch64| Build on CirrusCI with Fedora Latest, official newest rust, openssl3, gcc |
-| Linux musl amd64/aarch64 | Build on CirrusCI with Alpine Latest, official newest rust, openssl3, gcc |
+| Linux glibc/musl amd64| Build on Github with Fedora/Alpine Latest, official newest rust from rustup, openssl3, gcc |
+| Linux glibc aarch64 | Build on CirrusCI with Fedora Latest, official newest rust from rustup, openssl3, gcc |
+| Linux musl aarch64 | Build on CirrusCI with Alpine Latest, patched rust from alpine repo, openssl3, gcc |
 | FreeBSD amd64 | Build on CirrusCI wit FreeBSD RELEASE, repo modified to fetch not quarterly but **latest**, official newest rust, openssl1, clang/llvm |
 | NetBSD amd64| Build on GH official newest rust |
 | MacOS X amd64 | Build on GH, rust latest from GH checkout updated to latest, openssl3 |

@@ -53,4 +53,4 @@ Options:
 
 - `hctl -D -p /path/to/dirty_list.txt -o ./out.txt -m single -z speed -i yes -r yes` - will read single list optimized for speed, will append intro and save rejected and out in the running dir.
 - `hctl -D -p /path/to/dirty_lists -o ./out.txt -m multiple` - will read folder of lists optimized for memory without saving rejected.
-- `hctl -D -c /path/to/config/hctl.yml -o ./out.txt -m config` - will read folder of lists optimized for memory without saving rejected.
+- `hctl -D -c /path/to/config/hctl.yml -o ./out.txt -m config` - will read lists from network, listed in config of lists optimized for memory without saving rejected without intro.

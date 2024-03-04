@@ -50,8 +50,7 @@ Options:
 `domain` subcommand is used to manipulate hostlists containing only domains.
 
 ```bash
-
-# hctl -D -h
+# hctl -D --help
 Manipulate on domains
 
 Usage: hctl {domain|--domain|-D} [OPTIONS]
@@ -61,10 +60,13 @@ Options:
   -o, --out <out>            Path to the out file [stdout/path without quotes]
   -z, --optimize <optimize>  Optimize for memory or speed, default: memory [memory/speed]
   -c, --config <config>      Path to config [without qoutes]
-  -m, --mode <mode>          Process single or multiple lists [single/folder/config]
+  -m, --mode <mode>          Process single or multiple lists [single/folder/config/url]
   -i, --intro <intro>        Whether append intro "Assembled From:..." to out file from config [true/false]
   -r, --rejected <rejected>  Whether save rejected to ./rejected.txt [true/false]
   -f, --format <format>      Type of out format [dnsmasq/loopback/empty/linewise/bind/snort/unbound/machosts/hostperm1/junkbuster/littlesnitch/pdnsd]
+  -t, --validate <validate>  (Non-intrusive): Verbose validate your records in single file issuing dns-over-tls query in hardcoded servers [yes/no]
+  -d, --dns <dns>            Validate your processed records issuing dns query in predefined servers, config mode allows custom ones [yes/no]
+  -a, --pattern <pattern>    Input format of list [hosts/dnsmasq]
   -h, --help                 Print help
 ```
 
@@ -81,6 +83,8 @@ Options:
 
 ## Examples
 
-- `hctl -D -p /path/to/dirty_list.txt -o ./out.txt -m single -z speed -i yes -r yes` - will read single list optimized for speed, will append intro and save rejected and out in the running dir.
-- `hctl -D -p /path/to/dirty_lists -o ./out.txt -m multiple` - will read folder of lists optimized for memory without saving rejected.
-- `hctl -D -c /path/to/config/hctl.yml -o ./out.txt -m config` - will read lists from network, listed in config of lists optimized for memory without saving rejected without intro.
+- `hctl -D -m single -p /path/to/dirty_list.txt -o ./out.txt -z speed -i yes -r yes` - will read single list optimized for speed, will append intro and save rejected and out in the running dir.
+- `hctl -D -m url -p https://single.remote/list.txt -o ./out.txt` - will read single list directly from web, will append intro and save rejected and out in the running dir.
+- `hctl -D -m multiple -p /path/to/dirty_lists -o ./out.txt` - will read folder of lists optimized for memory without saving rejected.
+- `hctl -D -m config -c /path/to/config/hctl.yml -o ./out.txt` - will read lists from network, listed in config of lists optimized for memory without saving rejected without intro.
+- `hctl -D -m config -c https://remote.config/hctl.yml -o ./out.txt ` - will read lists from network, listed in remote config of lists optimized for memory without saving rejected without intro.

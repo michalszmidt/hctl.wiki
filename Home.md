@@ -8,14 +8,13 @@
 
 # [Installation](https://github.com/michalszmidt/hctl/wiki/Installation)
 
-# [Usage](https://github.com/michalszmidt/hctl/wiki/Usage)
-### [- Options](https://github.com/michalszmidt/hctl/wiki/Usage#options)
-### [- Examples](https://github.com/michalszmidt/hctl/wiki/Usage#examples)
+# [Building from source](https://github.com/michalszmidt/hctl/wiki/Developer#building-from-source)
 
 # [Manual](https://github.com/michalszmidt/hctl/wiki/Manual)
 ### [- Supported Formats](https://github.com/michalszmidt/hctl/wiki/Manual#supported-formats)
+### [- Usage](https://github.com/michalszmidt/hctl/wiki/Manual#usage)
 
-# [Building from source](https://github.com/michalszmidt/hctl/wiki/Developer#building-from-source)
+
 
 
 # History

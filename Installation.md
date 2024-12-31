@@ -85,7 +85,8 @@ _but will work probably with next release_
 | OS  | Comment |
 |-----|---------|
 | ~**DragonflyBSD** amd64~ | Build on GH, Rust tier 3 support, for 0.2.6 too old rust from repo |
-| ~**OpenBSD** adm64~ |  Build on GH, Rust tier 3 support, for 0.2.6 too old rust from repo |
+
+<!-- | ~**OpenBSD** adm64~ |  Build on GH, Rust tier 3 support, for 0.2.6 too old rust from repo | -->
 
 ### TODO
 | OS  | Comment |
@@ -110,6 +111,7 @@ Probably best workaround is package request to official vendor repo, as they hav
 
 | Revision  | dl |
 |-----------|-----------------|
+|  *0.2.7*  | ![GitHub release (latest by SemVer including pre-releases)](https://img.shields.io/github/downloads-pre/michalszmidt/hctl/0.2.7/total?label=%20) |
 |  *0.2.6*  | ![GitHub release (latest by SemVer including pre-releases)](https://img.shields.io/github/downloads-pre/michalszmidt/hctl/0.2.6/total?label=%20) |
 |  *0.2.5*  | ![GitHub release (latest by SemVer including pre-releases)](https://img.shields.io/github/downloads-pre/michalszmidt/hctl/0.2.5/total?label=%20) |
 |  *0.2.4*  | ![GitHub release (latest by SemVer including pre-releases)](https://img.shields.io/github/downloads-pre/michalszmidt/hctl/0.2.4/total?label=%20) |
@@ -125,6 +127,7 @@ Probably best workaround is package request to official vendor repo, as they hav
 ### amd64
 | Revision | Linux glibc | Linux musl | FreeBSD | MacOS X | Windows | NetBSD | OpenBSD | Illumos |
 |----------|-------------|------------|---------|---------|---------|--------|------|------------|
+|  *0.2.7*  | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.7/hctl-linux-glibc-amd64?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.7/hctl-linux-musl-amd64?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.7/hctl-freebsd-amd64?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.7/hctl-macosx-amd64?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.7/hctl-windows-amd64.exe?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.7/hctl-netbsd-amd64?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.7/hctl-openbsd-amd64?label=%20)  | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.7/hctl-illumos-amd64?label=%20) |
 |  *0.2.6*  | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.6/hctl-linux-glibc-amd64?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.6/hctl-linux-musl-amd64?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.6/hctl-freebsd-amd64?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.6/hctl-macosx-amd64?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.6/hctl-windows-amd64.exe?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.6/hctl-netbsd-amd64?label=%20) | :no_entry_sign:  | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.6/hctl-illumos-amd64?label=%20) |
 |  *0.2.5*  | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.5/hctl-linux-glibc-amd64?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.5/hctl-linux-musl-amd64?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.5/hctl-freebsd-amd64?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.5/hctl-macosx-amd64?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.5/hctl-windows-amd64.exe?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.5/hctl-netbsd-amd64?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.5/hctl-openbsd-amd64?label=%20) | :no_entry_sign: |
 |  *0.2.4*  | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.4/hctl-linux-glibc-amd64?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.4/hctl-linux-musl-amd64?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.4/hctl-freebsd-amd64?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.4/hctl-macosx-amd64?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.4/hctl-windows-amd64.exe?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.4/hctl-netbsd-amd64?label=%20) | :no_entry_sign:  | :no_entry_sign: |
@@ -139,6 +142,7 @@ Probably best workaround is package request to official vendor repo, as they hav
 ### aarch64
 | Revision | Linux glibc | Linux musl |  MacOS X | Windows |
 |----------|-------------|------------|----------|---------|
+|  *0.2.7*  | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.7/hctl-linux-glibc-aarch64?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.7/hctl-linux-musl-aarch64?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.7/hctl-macosx-silicon?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.7/hctl-windows-aarch64.exe?label=%20)  |
 |  *0.2.6*  | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.6/hctl-linux-glibc-aarch64?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.6/hctl-linux-musl-aarch64?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.6/hctl-macosx-silicon?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.6/hctl-windows-aarch64.exe?label=%20)  |
 |  *0.2.5*  | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.5/hctl-linux-glibc-aarch64?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.5/hctl-linux-musl-aarch64?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.5/hctl-macosx-silicon?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.5/hctl-windows-aarch64.exe?label=%20)  |
 |  *0.2.4*  | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.4/hctl-linux-glibc-aarch64?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.4/hctl-linux-musl-aarch64?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.4/hctl-macosx-silicon?label=%20) | ![Asset](https://img.shields.io/github/downloads/michalszmidt/hctl/0.2.4/hctl-windows-aarch64.exe?label=%20)  |
